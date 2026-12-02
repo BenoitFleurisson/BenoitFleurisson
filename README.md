@@ -6,11 +6,18 @@ My code repositories are private (they contain client data and access keys), so 
 
 ## Résultat — an AI coach for athletes
 
-- Plans the training week and the nutrition of each athlete.
-- Adapts the programme to goals and progress.
-- Writes the weekly review with AI.
+[![Résultat guided tour](assets/resultat-title.jpg)](assets/resultat-guided-tour.mp4)
+
+▶ [Watch the guided tour](assets/resultat-guided-tour.mp4) (3 min 38 s, app in French, demo profile)
+
+![Résultat screens](assets/resultat-screens.jpg)
+
+- Gets to know the athlete in a few questions, then builds the training week and the nutrition targets.
+- Asks every morning how they feel and how they slept, and adapts the day.
+- Guides each session set by set, with rest timers.
+- Tracks meals against protein, carbs and fat targets.
+- Adapts the programme to goals and progress, and writes the weekly review with AI.
 - Built with Claude Code · React, TypeScript, Supabase, Claude API, Cloudflare Pages.
-- Demo available on request.
 
 ## Property management tool — delivered to a client
 
