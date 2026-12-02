@@ -6,9 +6,9 @@ My code repositories are private (they contain client data and access keys), so 
 
 ## Résultat — an AI coach for athletes
 
-[![Résultat guided tour](assets/resultat-title.jpg)](assets/resultat-guided-tour.mp4)
+[![Résultat guided tour](assets/resultat-title.jpg)](https://benoitfleurisson.github.io/BenoitFleurisson/)
 
-▶ [Watch the guided tour](assets/resultat-guided-tour.mp4) (3 min 38 s, app in French, demo profile)
+▶ [Watch the guided tour](https://benoitfleurisson.github.io/BenoitFleurisson/) (3 min 38 s, app in French, demo profile)
 
 ![Résultat screens](assets/resultat-screens.jpg)
 
