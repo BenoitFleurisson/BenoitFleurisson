@@ -10,7 +10,7 @@ My code repositories are private (they contain client data and access keys), so 
 - Adapts the programme to goals and progress.
 - Writes the weekly review with AI.
 - Built with Claude Code · React, TypeScript, Supabase, Claude API, Cloudflare Pages.
-- Live app: [resultat.pages.dev](https://resultat.pages.dev)
+- Demo available on request.
 
 ## Property management tool — delivered to a client
 
